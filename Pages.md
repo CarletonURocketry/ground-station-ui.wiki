@@ -1,5 +1,3 @@
-Documentation for the UI pages.
-
 # Home
 
 Imports all the required graph components to be displayed on the main dashboard.
