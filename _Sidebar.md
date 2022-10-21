@@ -1,5 +1,15 @@
 # Pages
+
 # Components
+
 # Hooks
+
 # Utility Modules
-# Tutorials## 
+## chart-options
+## storage
+
+# Tutorials
+## Installing Dependencies
+## Repository Setup
+## Contributing
+## Resources
