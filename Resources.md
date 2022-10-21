@@ -1,25 +1,25 @@
 Listed below are some helpful guides and documentation for getting started with any of the languages, frameworks and libraries used in this project.
 
-## HTML
+# HTML
 
 - [W3Schools Documentation](https://www.w3schools.com/html/)
 - [Web Development Tutorial (includes CSS and a little JS)]()
 
-## CSS
+# CSS
 
 - [W3Schools Documentation](https://www.w3schools.com/css/)
 
-## JavaScript
+# JavaScript
 
 - [W3Schools Documentation](https://www.w3schools.com/js/)
 
-## React
+# React
 
 - [Intro to React course](https://scrimba.com/learn/learnreact)
 
-## Libraries
+# Libraries
 
-### Apache Echarts
+## Apache Echarts
 
 - [Documentation](https://echarts.apache.org/en/option.html#title)
 - [Examples](https://echarts.apache.org/examples/en/index.html)
