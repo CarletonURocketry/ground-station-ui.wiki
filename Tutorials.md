@@ -6,7 +6,7 @@ To contribute to the ground station UI project, please read these tutorials in o
 2. [Repository Setup](#repository-setup)
 3. [Contributing Guidelines](#contributing-guidelines)
 
-If you are new to any of the languages, frameworks or libraries that this project uses, you can visit the [resources]() section to find some documentation on how they work and guides on getting started with learning.
+If you are new to any of the languages, frameworks or libraries that this project uses, you can visit the [resources](https://github.com/CarletonURocketry/ground-station-ui/wiki/Resources) section to find some documentation on how they work and guides on getting started with learning.
 
 # Installing Development Dependencies
 
