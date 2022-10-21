@@ -18,7 +18,7 @@ The ground station UI uses HTML, CSS and React. React is a JavaScript framework 
 
 This allows us to re-use code snippets, and also bundles the HTML snippets with their CSS styles and JavaScript functionality. This way, each component is independent, and can be re-used multiple times anywhere in the UI.
 
-Handy tutorials for HTML, CSS, JavaScript and React are linked in the [resources section](./Resources.md).
+Handy tutorials for HTML, CSS, JavaScript and React are linked in the [resources section](https://github.com/CarletonURocketry/ground-station-ui/wiki/Resources).
 
 If you are already familiar with React, please note that this project uses functional components.
 
