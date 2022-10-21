@@ -1,8 +1,6 @@
-# Contributing
-
 Some instruction for contributing, as well as some tips on how to design your components.
 
-## What to do
+# What to do
 
 **Create an issue on the GitHub page and assign it to yourself.**
 
@@ -12,11 +10,11 @@ Try to create issues for yourself that don't interfere with other code as much a
 
 When you're done with your feature, make a pull request!
 
-## Standards
+# Standards
 
 Some coding standards to ensure that all the code is compatible and consistent.
 
-### Components
+## Components
 
 - Components will be made as functional components using React
 - All component files are to be named with the extension `.jsx` even though `.js` will work
@@ -25,15 +23,15 @@ Some coding standards to ensure that all the code is compatible and consistent.
   - `Home.jsx` will have CSS file called `Home.css`
 - Organize your imports in groups (components, utilities, hooks, etc.)
 
-### Hooks
+## Hooks
 
 - Custom hooks should be given filenames ending with `.js` and be nested in the `/hooks` directory
 
-### Utils
+## Utils
 
 - All utility modules should be given filenames ending with `.js` and be nested in the `/utils` directory
 
-### CSS Styles
+## CSS Styles
 
 - CSS stylesheets should use `rem` units for any sizing
   - This allows for easy resizing of components on different screen sizes without having to include many breakpoints (annoying CSS resizing function)
@@ -41,13 +39,13 @@ Some coding standards to ensure that all the code is compatible and consistent.
   - Do this using the `var(--variable-name)` syntax
   - Exceptions to this rule are colours that will be used very few times and cannot be substituted for a colour in the `global.css` file, such as the green used to colour in the board connection status
 
-### HTML
+## HTML
 
 - HTML tags should be descriptive.
   - Yes, a `<div>` tag would work to contain the main content of your page, but it is better practice to use the `<main>` tag
   - Descriptive class names, IDs and HTML tags should replace the need for comments
 
-### JavaScript
+## JavaScript
 
 - Use utility modules when possible
 - Document all functions and variables in utility modules
