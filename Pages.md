@@ -7,8 +7,6 @@ Documentation for the UI pages.
 
 # Home
 
-## Component
-
 Imports all the required graph components to be displayed on the main dashboard.
 The graph section receives an ID of `#graphs`.
 
