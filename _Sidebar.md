@@ -5,8 +5,8 @@
 # Hooks
 
 # Utility Modules
-## chart-options
-## storage
+- [chart-options](https://github.com/CarletonURocketry/ground-station-ui/wiki/chart-options)
+- [storage](https://github.com/CarletonURocketry/ground-station-ui/wiki/storage)
 
 # [Tutorials](https://github.com/CarletonURocketry/ground-station-ui/wiki/Tutorials)
 - [Installing Dependencies](https://github.com/CarletonURocketry/ground-station-ui/wiki/Installing-Development-Dependencies)
