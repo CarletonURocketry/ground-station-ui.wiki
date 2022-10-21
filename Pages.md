@@ -1,10 +1,5 @@
 Documentation for the UI pages.
 
-# Index
-
-- Home
-- Map
-
 # Home
 
 Imports all the required graph components to be displayed on the main dashboard.
