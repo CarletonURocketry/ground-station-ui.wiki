@@ -1,6 +1,6 @@
 Now that everything is installed, you can set up the repository on your own machine so that you can start working on adding features.
 
-## Cloning the Repository
+# Cloning the Repository
 
 The repository for the Ground Station UI can be found [here](https://github.com/CarletonURocketry/ground-station-ui).
 
@@ -11,7 +11,7 @@ The repository for the Ground Station UI can be found [here](https://github.com/
 3. Once the repository has been cloned, open the groud-station-ui folder in your code editor of choice (VSCode is recommended)
 4. Celebrate!
 
-## Running the UI
+# Running the UI
 
 The React framework requires _a lot_ of dependencies, called node modules. Because there are so many of these, they aren't included in the repository, or it would take forever to `push` and `clone` because so much data is being sent each time.
 
