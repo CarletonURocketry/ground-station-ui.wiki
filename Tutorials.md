@@ -1,5 +1,3 @@
-# Tutorials
-
 To contribute to the ground station UI project, please read these tutorials in order.
 
 1. [Installing Development Dependencies](#installing-development-dependencies)
