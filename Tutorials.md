@@ -141,7 +141,7 @@ Some coding standards to ensure that all the code is compatible and consistent.
 
 - CSS stylesheets should use `rem` units for any sizing
   - This allows for easy resizing of components on different screen sizes without having to include many breakpoints (annoying CSS resizing function)
-- All colours should be pulled from the `:root` colour variables (found in [`global.css`](../../../public/global.css))
+- All colours should be pulled from the `:root` colour variables (found in [`global.css`](https://github.com/CarletonURocketry/ground-station-ui/blob/main/public/global.css))
   - Do this using the `var(--variable-name)` syntax
   - Exceptions to this rule are colours that will be used very few times and cannot be substituted for a colour in the `global.css` file, such as the green used to colour in the board connection status
 
