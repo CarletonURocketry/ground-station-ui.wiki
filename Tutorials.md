@@ -36,7 +36,7 @@ Make sure that when you see the option **Add Python to PATH** with a checkbox, s
 
 ### Backend
 
-The backend that will supply us with live testing data can be found **[here](nhttps://github.com/CarletonURocketry/ground-station)**. You will need to clone the repository on your machine (anywhere is fine) using the command `git clone <url>` where the URL is the repository URL you will copy from the bright green **code** button.
+The backend that will supply us with live testing data can be found **[here](https://github.com/CarletonURocketry/ground-station)**. You will need to clone the repository on your machine (anywhere is fine) using the command `git clone <url>` where the URL is the repository URL you will copy from the bright green **code** button.
 
 This assumes you have Git installed already as per the previous meetings. If not, please Google how to install Git or ask a team member.
 
@@ -52,16 +52,18 @@ If you have trouble installing any modules, Google "how to install" and the name
 
 Now that everything is installed, you can set up the repository on your own machine so that you can start working on adding features.
 
-## Cloning the Repository
+## Forking the Repository
 
 The repository for the Ground Station UI can be found [here](https://github.com/CarletonURocketry/ground-station-ui).
 
-**To clone the repository to your machine:**
+**To fork the repository and get it on your machine:**
 
-1. In your terminal, navigate to the directory (folder) where you want to store the repository
-2. Enter the command `git clone https://github.com/CarletonURocketry/ground-station-ui.git`
-3. Once the repository has been cloned, open the groud-station-ui folder in your code editor of choice (VSCode is recommended)
-4. Celebrate!
+1. Click the fork button the repository page and name your fork (keeping the same name is fine)
+2. Under the green **code** button, copy the repository URL for cloning.
+2. In your terminal, navigate to the directory (folder) where you want to store the repository
+3. Enter the command `git clone <url>`, where url is the URL you copied in step 2.
+4. Once the repository has been cloned, open the groud-station-ui folder in your code editor of choice (VSCode is recommended)
+5. Celebrate!
 
 ## Running the UI
 
