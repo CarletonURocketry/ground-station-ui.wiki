@@ -4,7 +4,7 @@ Fetches x and y data from historical telemetry data in local storage.
 
 **Parameters:**
 - x_cb (function): Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
-- y_cb (fcuntion): Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
+- y_cb (function): Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
 
 **Returns:** An array of X data points and an array of Y data points, both as React state variables.
 
