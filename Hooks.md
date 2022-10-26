@@ -8,6 +8,14 @@ Fetches x and y data from historical telemetry data in local storage.
 
 **Returns:** An array of X data points and an array of Y data points, both as React state variables.
 
+## Examples
+Here is an example x_callback function for mapping packets to mission times, where data is an array of historical telemetry packets and packet is an individual element of that array:
+```JavaScript
+const get_x = (data) => {
+  return data.map((packet) => packet.altitude.mission_time);
+};
+```
+
 # useWebsocket
 
 Connects to a websocket and receives incoming data, attempting auto reconnect whenever the connection is broken.
