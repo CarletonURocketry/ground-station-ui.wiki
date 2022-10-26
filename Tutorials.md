@@ -65,6 +65,21 @@ The repository for the Ground Station UI can be found [here](https://github.com/
 4. Once the repository has been cloned, open the groud-station-ui folder in your code editor of choice (VSCode is recommended)
 5. Celebrate!
 
+## Connecting to the Original Repository
+
+While working on your fork, you'll want to make sure your copy of the UI is up to date with the changes made to the original repository.
+
+**Adding the original repository:**
+1. Open your forked repository's directory in the terminal.
+2. Enter the command `git remote add upstream https://github.com/CarletonURocketry/ground-station-ui.git`
+
+Any time you want to pull the latest changes from the original repository, you can now do the following:
+1. Commit all your changes.
+2. Push your changes.
+3. Run `git fetch upstream`.
+
+If there are any merge conflicts, you will have to resolve them yourself. It is recommended that you pull the latest changes from the original repository every time you return to working on your fork.
+
 ## Running the UI
 
 The React framework requires _a lot_ of dependencies, called node modules. Because there are so many of these, they aren't included in the repository, or it would take forever to `push` and `clone` because so much data is being sent each time.
