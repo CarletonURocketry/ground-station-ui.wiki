@@ -76,7 +76,8 @@ While working on your fork, you'll want to make sure your copy of the UI is up t
 Any time you want to pull the latest changes from the original repository, you can now do the following:
 1. Commit all your changes.
 2. Push your changes.
-3. Run `git fetch upstream`.
+3. Enter `git fetch upstream`.
+4. Enter `git merge upstream/main main`.
 
 If there are any merge conflicts, you will have to resolve them yourself. It is recommended that you pull the latest changes from the original repository every time you return to working on your fork.
 
