@@ -23,7 +23,7 @@ Connects to a websocket and receives incoming data, attempting auto reconnect wh
 **Parameters:**
 - websocket_address (string): The URL address where the websocket is located.
 
-**Returns:** The latest data received from the websocket as JSON stored in a React state variable.
+**Returns:** The latest data received from the websocket as JSON stored in a React state variable, as well as a reference to the websocket object.
 
 # useKey
 
