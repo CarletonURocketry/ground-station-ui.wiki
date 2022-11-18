@@ -1,4 +1,4 @@
-#  Gauge Graph Component 
+# React Echarts Gauge Graph 
 
 #### Uses the ReactEcharts library to create gauge meter components by passing the following parameters:
 1. `x_cb`: passes the array of 10 x values from the WebSocket 
