@@ -5,14 +5,6 @@
 
 The mission timer displays the mission time in HH:MM:SS format.
 
-# PageLink
-
-*Parameters:*
-- `to` (string) A URL for the associated page
-- `children` (string) The text written inside a PageLink component, which should be the name of the associated page
-
-The PageLink component serves as a wrapper for the react-router-dom Link component. All UI pages should have an associated PageLink component within the Navbar component in App.jsx.
-
 # Navbar
 
 *Parameters:*
