@@ -9,10 +9,10 @@ Fetches x and y data from historical telemetry data in local storage.
 **Returns:** An array of X data points and an array of Y data points, both as React state variables.
 
 ## Examples
-Here is an example x_callback function for mapping packets to mission times, where data is an array of historical telemetry packets and packet is an individual element of that array:
+Here is an example x callback function for mapping packets to mission times. `data` is a JSON object structured the same way as the [websocket JSON](https://github.com/CarletonURocketry/ground-station/blob/main/static/websocket.json), except each sub-key contains an array of packets. It is this array of packets that are mapped to new arrays of specific values.
 ```JavaScript
 const get_x = (data) => {
-  return data.map((packet) => packet.altitude.mission_time);
+  return data.altitude.map((packet) => packet.mission_time);
 };
 ```
 
