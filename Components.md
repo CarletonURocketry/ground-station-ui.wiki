@@ -30,13 +30,15 @@ The command is `telemetry replay play <mission recording>`, where `<mission reco
 # GaugeGraph 
 
 *Parameters:*
+- `title` (string) The title of the graph
 - `x_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `y_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `unit` (string) Unit of the y-axis 
 - `min` (int) Minimum of the display range for the gauge graph 
 - `max` (int) Maximum of the display range for the gauge graph
-- `colour1` (string) The start colour in hex for the gradient of the inner gauge line
-- `colour2` (string) The end colour in hex for the gradient of the inner gauge line
+- `inner_colour_1` (string) The start colour in hex for the gradient of the inner gauge line
+- `inner_colour_2` (string) The end colour in hex for the gradient of the inner gauge line
+- `outer_colour` (string) The colour in hex for the outer gauge line
 - `className` (string) Allows for custom styling using CSS classes
 
 GaugeGraph displays the latest single data point for the information found using the x and y callbacks in gauge form. This component can be passed custom colours.
@@ -50,6 +52,7 @@ GaugeGraph displays the latest single data point for the information found using
 - `x_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `y_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `options` (JSON object) The JSON options object required by the ReactEcharts component
+- `className` (string) The CSS class to be applied to the graph
 
 The DashboardGraph component displays a simple line chart with x and y data. Plotted data points are visible with dots as indicators.
 If no options are passed the DashboardGraph component, it will use the [DashGraph]() options by default.
