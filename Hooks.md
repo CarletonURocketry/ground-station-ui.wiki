@@ -13,6 +13,9 @@ Here is an example callback function for mapping packets to mission times. `data
 const get_x = (data) => {
   return data.altitude.map((packet) => packet.mission_time);
 };
+
+// Fetching data
+const x_data = useStorage(get_x);
 ```
 
 # useWebsocket
