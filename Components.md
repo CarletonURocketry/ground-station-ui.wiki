@@ -54,6 +54,7 @@ GaugeGraph displays the latest single data point for the information found using
 - `x_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `y_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `options` (JSON object) The JSON options object required by the ReactEcharts component
+- `line_colour` (integer) The number associated with the accent colour that will be used to colour the chart's line
 - `className` (string) The CSS class to be applied to the graph
 
 The DashboardGraph component displays a simple line chart with x and y data. Plotted data points are visible with dots as indicators.
