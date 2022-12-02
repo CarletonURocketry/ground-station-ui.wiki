@@ -1,15 +1,14 @@
 # useStorage
 
-Fetches x and y data from historical telemetry data in local storage.
+Fetches data from the local storage data buffer
 
 **Parameters:**
-- `x_cb` (function) Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
-- `y_cb` (function) Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
+- `fetch_cb` (function) Callback function that takes an array of telemetry packets as input and maps it to an array of data points to be returned.
 
-**Returns:** An array of X data points and an array of Y data points, both as React state variables.
+**Returns:** An array of historical telemetry data points as React state variables.
 
 ## Examples
-Here is an example x callback function for mapping packets to mission times. `data` is a JSON object structured the same way as the [websocket JSON](https://github.com/CarletonURocketry/ground-station/blob/main/static/websocket.json), except each sub-key contains an array of packets. It is this array of packets that are mapped to new arrays of specific values.
+Here is an example callback function for mapping packets to mission times. `data` is a JSON object structured the same way as the [websocket JSON](https://github.com/CarletonURocketry/ground-station/blob/main/static/websocket.json), except each sub-key contains an array of packets. It is this array of packets that are mapped to new arrays of specific values.
 ```JavaScript
 const get_x = (data) => {
   return data.altitude.map((packet) => packet.mission_time);
