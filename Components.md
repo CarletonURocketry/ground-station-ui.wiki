@@ -49,6 +49,8 @@ GaugeGraph displays the latest single data point for the information found using
 - `title` (string) The title of the graph
 - `x-title` (string) The title for the x-axis of the graph
 - `y-title` (string) The title for the y-axis of the graph
+- `x_unit` (string) The unit of measurement for the x-axis of the graph
+- `y_unit` (string) The unit of measurement for the y-axis of the graph
 - `x_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `y_cb` (function) See [useStorage documentation](https://github.com/CarletonURocketry/ground-station-ui/wiki/Hooks#usestorage)
 - `options` (JSON object) The JSON options object required by the ReactEcharts component
