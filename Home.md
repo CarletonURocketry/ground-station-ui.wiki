@@ -15,3 +15,4 @@ The UI also supports flight replay. The backend can send the UI recorded flight 
 # Contribution
 
 To contribute to this project, please follow [the set up and contribution guidelines](https://github.com/CarletonURocketry/ground-station-ui/wiki/Tutorials).
+*Contribution is only open to members of the CUInSpace Rocketry Design team or Carleton University.*
